@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://1prayerresearch.org/assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
   :root{
     --ink:#141414;
@@ -23,7 +23,7 @@
     --paper-2:#F3EFE7;
     --rule:#DED7C9;
     --muted:#5E584F;
-    --display:"Cormorant Garamond", Garamond, "Times New Roman", serif;
+    --display:"Bodoni Moda", Didot, "Bodoni MT", "Times New Roman", serif;
     --text:"Source Serif 4", Georgia, "Times New Roman", serif;
     --measure:34rem;
   }
@@ -42,7 +42,7 @@
   .wrap{width:min(100% - 2.5rem, 68rem);margin-inline:auto}
   .narrow{max-width:var(--measure)}
 
-  h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.12;letter-spacing:-.01em;margin:0}
+  h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.14;letter-spacing:-.005em;margin:0;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
   p{margin:0 0 1.15em}
   p:last-child{margin-bottom:0}
   a{color:var(--crimson);text-underline-offset:.18em;text-decoration-thickness:.5px}
@@ -64,7 +64,7 @@
   .bar{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1.1rem 0}
   .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:inherit}
   .brand img{width:38px;height:38px;display:block}
-  .brand b{font-family:var(--display);font-size:1.12rem;font-weight:600;letter-spacing:.005em;white-space:nowrap}
+  .brand b{font-family:var(--display);font-size:1.08rem;font-weight:600;letter-spacing:.01em;white-space:nowrap;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
   nav{display:flex;gap:1.6rem;font-size:.88rem}
   nav a{color:var(--muted);text-decoration:none}
   nav a:hover{color:var(--crimson)}
@@ -91,6 +91,7 @@
   }
   .lede{
     font-family:var(--display);
+    font-weight:400;
     font-size:clamp(1.2rem,1.05rem + .55vw,1.5rem);
     line-height:1.5;color:var(--muted);
     max-width:40rem;margin-inline:auto;
@@ -125,7 +126,8 @@
   /* Sections */
   section.band{padding:clamp(3.5rem,8vw,5.5rem) 0}
   .alt{background:var(--paper-2)}
-  .sechead{max-width:var(--measure);margin-bottom:2.8rem}
+  .sechead{max-width:46rem;margin-bottom:2.8rem}
+  .sechead p{max-width:var(--measure)}
   .sechead h2{font-size:clamp(1.65rem,1.3rem + 1.5vw,2.3rem);margin-bottom:.9rem}
   .sechead p{color:var(--muted)}
 

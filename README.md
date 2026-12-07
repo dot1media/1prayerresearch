@@ -33,7 +33,7 @@ No build step. Vercel serves `index.html` from the repository root as is.
 | Paper alt | `#F3EFE7` | Alternating band |
 | Rule | `#DED7C9` | Hairlines and borders |
 
-Display face is Cormorant Garamond, text face is Source Serif 4, both from Google Fonts.
+Display face is Bodoni Moda, matching the Didone numerals in the logo wordmark. Text face is Source Serif 4. Both from Google Fonts.
 
 ## Before deploying
 
