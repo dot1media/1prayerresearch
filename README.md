@@ -6,7 +6,7 @@ Static site for the 1Prayer Research Collective, publisher of *The Journal of Th
 
 - **Domain registrar and DNS:** Squarespace
 - **Site hosting:** Vercel, deployed from this repository
-- **Journal platform:** Open Journal Systems on Railway, at `journals.1prayerresearch.org`
+- **Journal platform:** Open Journal Systems on Railway, at `journal.1prayerresearch.org`
 
 The journal is a separate deployment. Nothing in this repository serves it.
 
@@ -37,4 +37,4 @@ Display face is Cormorant Garamond, text face is Source Serif 4, both from Googl
 
 ## Before deploying
 
-- [ ] Confirm `journals.1prayerresearch.org` resolves, so the journal link is not dead
+- [ ] Confirm `journal.1prayerresearch.org` resolves, so the journal link is not dead
