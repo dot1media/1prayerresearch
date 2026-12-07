@@ -37,5 +37,4 @@ Display face is Cormorant Garamond, text face is Source Serif 4, both from Googl
 
 ## Before deploying
 
-- [ ] Replace the placeholder enquiries address in `index.html`
 - [ ] Confirm `journals.1prayerresearch.org` resolves, so the journal link is not dead
