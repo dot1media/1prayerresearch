@@ -145,12 +145,23 @@
   .meta dd:last-child{margin-bottom:0}
 
   /* Footer */
-  footer{border-top:1px solid var(--rule);padding:2.8rem 0;font-size:.85rem;color:var(--muted)}
-  .footgrid{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between;align-items:flex-start}
-  footer img{width:46px;height:46px;display:block;margin-bottom:.9rem}
-  footer a{color:var(--muted)}
-  footer a:hover{color:var(--crimson)}
-  .footlinks{display:flex;gap:1.4rem;flex-wrap:wrap}
+  .sechead h2{font-family:var(--display)}
+  footer{border-top:1px solid var(--rule);background:var(--paper-2);padding:3.4rem 0 2rem;font-size:.86rem;color:var(--muted)}
+  footer a{color:var(--muted);text-decoration:none}
+  footer a:hover{color:var(--crimson);text-decoration:underline}
+  .foot-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(1.6rem,3.5vw,3rem)}
+  @media(max-width:860px){.foot-top{grid-template-columns:1fr 1fr;gap:2.2rem}}
+  @media(max-width:520px){.foot-top{grid-template-columns:1fr}}
+  .foot-brand img{width:52px;height:52px;display:block;margin-bottom:1rem}
+  .foot-brand .nm{font-family:var(--display);font-size:1.1rem;font-weight:600;color:var(--ink);margin-bottom:.5rem}
+  .foot-brand p{font-size:.86rem;margin-bottom:.5rem;max-width:22rem}
+  .foot-col h4{font-family:var(--text);font-size:.68rem;font-weight:600;letter-spacing:.17em;
+    text-transform:uppercase;color:var(--crimson);margin:0 0 .9rem}
+  .foot-col ul{list-style:none;margin:0;padding:0}
+  .foot-col li{margin-bottom:.5rem;line-height:1.5}
+  .foot-bottom{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;
+    margin-top:2.8rem;padding-top:1.4rem;border-top:1px solid var(--rule);font-size:.79rem}
+  .foot-bottom p{margin:0;max-width:44rem}
 </style>
 </head>
 <body>
@@ -241,19 +252,59 @@
     </div>
   </section>
 
+  <section class="band" id="framework">
+    <div class="wrap">
+      <div class="sechead" style="max-width:44rem;margin-bottom:1.6rem">
+        <p class="eyebrow">Related work</p>
+        <h2 style="font-size:clamp(1.65rem,1.3rem + 1.5vw,2.3rem);margin-bottom:1rem">The framework behind the name</h2>
+      </div>
+      <div style="max-width:var(--measure)">
+        <p>Our first journal takes its name from Theopoetecology, an interdisciplinary research framework that reads theology, making and habitat as a single relation rather than three adjacent subjects. It is the lens the journal's editors read through.</p>
+        <p>It is not a requirement placed on contributors. Authors need not adopt the framework or any part of its vocabulary, and submissions are assessed on the quality of their argument and their evidence.</p>
+        <p><a href="https://theopoetecology.org">Read about the framework</a></p>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer>
-  <div class="wrap footgrid">
-    <div>
-      <img src="assets/seal.png" alt="">
-      <div>1Prayer Research Collective<br>Wasilla, Alaska</div>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="assets/seal.png" alt="">
+        <div class="nm">1Prayer Research Collective</div>
+        <p>An independent, diamond open access research publisher.</p>
+        <p>Wasilla, Alaska, United States</p>
+      </div>
+      <div class="foot-col">
+        <h4>Publishing</h4>
+        <ul>
+          <li><a href="https://journal.1prayerresearch.org">The Journal of Theopoetecology</a></li>
+          <li><a href="https://journal.1prayerresearch.org/theopoetecology/about/submissions">Submissions</a></li>
+          <li><a href="#publishing">Open access policy</a></li>
+          <li>Online ISSN: pending</li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Research</h4>
+        <ul>
+          <li><a href="https://theopoetecology.org">Theopoetecology</a></li>
+          <li><a href="#about">About the collective</a></li>
+          <li><a href="https://publicationethics.org/core-practices">Publication ethics</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:contact@1prayerresearch.org">contact@1prayerresearch.org</a></li>
+          <li>Enquiries, permissions<br>and review invitations</li>
+        </ul>
+      </div>
     </div>
-    <div class="footlinks">
-      <a href="https://journal.1prayerresearch.org">The Journal of Theopoetecology</a>
-      <a href="#publishing">Publishing</a>
-      <a href="#about">About</a>
-      <a href="mailto:contact@1prayerresearch.org">contact@1prayerresearch.org</a>
+    <div class="foot-bottom">
+      <p>&copy; 2026 1Prayer Research Collective. Articles are published under a <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International licence</a>; authors retain copyright.</p>
+      <p>Publication ethics follow the <a href="https://publicationethics.org/core-practices">COPE core practices</a>.</p>
     </div>
   </div>
 </footer>
